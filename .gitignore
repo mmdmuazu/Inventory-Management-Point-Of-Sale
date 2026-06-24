@@ -1,0 +1,5 @@
+node_modules/
+.gradle/
+dist/
+.env.example/
+G_Console_O_Auth.json
